@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="submit.html">
+        <h2>Account Opening Form</h2>
+        <b>Personal Details</b>
+        <br><br>
+        <label for="">First Name</label>
+        <input type="text" required maxlength="10" minlength="5" placeholder="Your First name">
+        <br><br>
+        <label for="">Last Name</label>
+        <input type="text" placeholder="input your last name">
+        <br><br>
+        <label for="">Date of birth</label>
+        <input type="date" placeholder="your date of birth">
+        <br><br>
+        <label for="">Gender</label>
+        <input type="radio" name="gender">
+        <span>Male</span>
+        <input type="radio" name="gender">
+        <span>Female</span>
+        <br><br>
+        <label for="">Phone Number</label>
+        <input type="number" placeholder="your phone number">
+        <br><br>
+        <label for="">Email Address</label>
+        <input type="email" placeholder="input your email">
+        <br><br>
+        <label for="">password</label>
+        <input type="password" name="" id="" required minlength="5" placeholder="password"><br><br>
+        <label for="">Address</label>
+        <textarea name="" id="" cols="25" rows="5"></textarea>
+        <br><br>
+        <label for="">Age</label>
+        <input type="number" min="18">
+        <br><br>
+        <label for="">Nationality</label>
+        <input type="text">
+        <br><br>
+        <label for="">State of origin</label>
+        <select name="" id="">
+            <option value="">Select field</option>
+            <option value="">Adamawa</option>
+            <option value="">Osun</option>
+            <option value="">Oyo</option>
+            <option value="">Kaduna</option>
+            <option value="">Ogun</option>
+            <option value="">Platuea</option>
+            <option value="">Rivers</option>
+            <option value="">Sokoto</option>
+            <option value="">Kogi</option>
+        </select>
+        <br><br>
+        <label for="">Local Government Area</label>
+        <select name="" id="">
+            <option value="">Select field</option>
+            <option value="">Iseyin</option>
+            <option value="">Osun</option>
+            <option value="">Oyo</option>
+        </select>
+        <br><br>
+        <label for="">National Identification Number (NIN)</label>
+        <input type="number">
+        <br><br>
+        <label for="">Bank Verification Number (BVN)</label>
+        <input type="number">
+        <br><br>
+        <label for="">Religion</label>
+        <input type="text">
+        <br><br>
+        <label or="">Marital Status</label>
+        <input type="radio" name="marital-status">
+        <span>Single</span>
+        <input type="radio" name="marital-status">
+        <span>Married</span>
+        <input type="radio" name="marital-status">
+        <span>Divorced</span>
+        <hr>
+        <b>Next of kin information</b>
+        <br><br>
+        <label for="">Name of next of kin</label>
+        <input type="text">
+        <br><br>
+        <label for="">Next of kin's address</label>
+        <textarea name="" id="" cols="25" rows="5"></textarea>
+        <br><br>
+        <label for="">Next of kin phone number</label>
+        <input type="number">
+
+        <hr>
+
+        <b>ACCOUNT INFORMATION</b> <br><br>
+        <label for="">Account Name</label>
+        <small>(This is how your name appears on your bank card)</small><br>
+        <textarea name="" id="" cols="80"></textarea> <br><br>
+        <label for="">Account Type</label>
+        <input type="radio" name="account-type">
+        <span>Savings</span>
+        <input type="radio" name="account-type">
+        <span>Current</span>
+        <input type="radio" name="account-type">
+        <span>Fixed</span> <br><br>
+        <label for="">Signature</label>
+        <input type="file" accept="*.jpg, .jpeg, .png">
+        <br><br>
+        <label for="">Passport</label>
+        <input type="file" accept="*.jpg, .jpeg, .png" multiple><br><br>
+        <input type="image" src="data:image/jpeg;base64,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" alt=""><br><br>
+         <label for="">Accademic qualificaton</label>
+         <input type="checkbox" name="Accademic qualificaton">
+         <span>O'level</span>
+         <input type="checkbox" name="Accademic qualificaton">
+         <span>b.sc</span>
+         <input type="checkbox" name="Accademic qualificaton">
+         <span>m.sc</span>
+         <button type="submit">submit</button>
+    </form>
+</body>
+</html>
