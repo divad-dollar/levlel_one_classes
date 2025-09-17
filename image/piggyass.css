@@ -1,0 +1,335 @@
+body {
+    background-color: white;
+    color: white;
+}
+.mother {
+    width: 1000px;
+    height: 500px;
+    display: flex;
+    gap: 25px;
+    justify-self: center;
+    margin: 50px;
+}
+.box {
+    display: flex;
+    align-items: flex-end;
+    color: black;
+    text-align: center;
+}
+p {
+    margin-top: -20px;
+}
+.chart {
+    transform-origin: bottom;
+}
+
+.chart1 {
+    height: 300px;
+    width: 50px;
+    background-color: rgb(21, 121, 253);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 0.5s ease-in;
+
+}
+.chart2 {
+    height: 400px;
+     width: 50px;
+    background-color:rgb(244, 29, 105);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 0.3s ease-in;
+}
+.chart3 {
+     height: 320px;
+    width: 50px;
+    background-color: rgb(21, 121, 253);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 0.7s ease-in;
+
+}
+.chart4 {
+     height: 350px;
+    width: 50px;
+    background-color: rgb(244, 29, 105);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 0.8s ease-in;
+}
+.chart5 {
+     height: 370px;
+    width: 50px;
+    background-color: rgb(21, 121, 253);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 0.9s ease-in;
+}
+.chart6 {
+    height: 310px;
+     width: 50px;
+    background-color:rgb(244, 29, 105);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 0.99s ease-in;
+}
+.chart7 {
+     height: 360px;
+    width: 50px;
+    background-color: rgb(21, 121, 253);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 1s ease-in;
+
+}
+.chart8 {
+     height: 325px;
+    width: 50px;
+    background-color: rgb(244, 29, 105);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 2s ease-in;
+}
+.chart9 {
+     height: 400px;
+    width: 50px;
+    background-color: rgb(21, 121, 253);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 3s ease-in;
+}
+.chart10 {
+    height: 320px;
+     width: 50px;
+    background-color:rgb(244, 29, 105);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 4s ease-in;
+}
+.chart11 {
+     height: 370px;
+    width: 50px;
+    background-color: rgb(21, 121, 253);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 4s ease-in;
+
+}
+.chart12 {
+     height: 340px;
+    width: 50px;
+    background-color: rgb(244, 29, 105);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 4s ease-in;
+}
+.chart13 {
+     height: 310px;
+    width: 50px;
+    background-color: rgb(21, 121, 253);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 5s ease-in;
+}
+.chart14 {
+    height: 380px;
+     width: 50px;
+    background-color:rgb(244, 29, 105);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    animation: chartflow 5s ease-in;
+    transform-origin: bottom;
+}
+@keyframes chartflow {
+    to {
+        transform: scale(100%);
+    }
+    from {
+        transform: scale(0%);
+    }
+    
+}
+span {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: -16px;
+    text-align: center;
+    margin-left: 10px;
+}
+.mother2 {
+    margin-top: 50px;
+    width: 100%;
+    height: 1000px;
+    background-color:white;
+    align-content: center;
+    justify-content: center;
+    padding-top: 30px;
+}
+.container {
+    justify-self: center;
+}
+.box1 {
+    display: flex;
+
+    
+}
+.box1 :nth-child(1) {
+    width: 300px;
+    height: 40px;
+    background-color: rgb(1, 1, 2);
+    animation: falling 0.3s forwards;
+    visibility: hidden;
+    animation-delay: 1s;
+    justify-content: space-between;
+}
+.box1 :nth-child(2) {
+    width: 450px;
+    height: 40px;
+    background-color: rgb(255, 28, 96);
+     animation: falling 0.3s forwards;
+    visibility: hidden;
+    animation-delay: .9s;
+}
+.box2 {
+    display: flex;
+
+}
+.box2 :nth-child(1) {
+    width: 200px;
+    height: 100px;
+    background-color: rgb(253, 92, 33);
+     animation: falling 0.3s forwards;
+    visibility: hidden;
+    animation-delay: .7s;
+}
+.box2-div2 :nth-child(1) {
+     width: 550px;
+     height: 40px;
+     background-color: yellow;
+      animation: falling 0.3s forwards;
+    visibility: hidden;
+    animation-delay: .5s;
+}
+.box2-div2 :nth-child(2) {
+     width: 550px;
+     height: 60px;
+     background-color:rgb(129, 27, 253);
+      animation: falling 0.3s forwards;
+    visibility: hidden;
+    animation-delay: .4s;
+}
+.box3 {
+    width: 750px;
+    height: 80px;
+    background-color: rgb(21, 218, 126);
+     animation: falling 0.3s forwards;
+    visibility: hidden;
+    animation-delay: .2s;
+}
+.box4 {
+    width: 750px;
+    height: 100px;
+    background-color: rgb(15, 65, 247);
+     animation: falling 0.3s forwards;
+    visibility: hidden;
+}
+@keyframes falling {
+    to {
+        transform: translateY(0px);
+        visibility: visible;
+    }
+    from {
+        transform: translateY(-100px);
+        visibility: hidden;
+    }
+}
+.mother3 {
+    display: flex;
+    margin-top: 90px;
+    margin-left: 90px;
+    width: 100%;
+    height: 1000px;
+    background-color:white;
+    /* align-content: center;
+    justify-content: center; */
+} 
+.texts {
+    
+}
+.texts div {
+    margin-top: 20px;
+    color: rgb(99, 177, 255);
+    text-align: right;
+    margin-right: 20px;
+}
+.candle div {
+    margin-top: 20px;
+    margin-right: 20px;
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+    color:rgb(1, 1, 16) ;
+    align-items: last baseline;
+    font-size: 25px; 
+    font-weight: bolder;
+}
+.candle {
+    border-left: 5px solid rgb(2, 2, 24);
+    height: 490px;
+
+}
+.candle div:nth-child(1) {
+    width: 600px;
+    height: 40px;
+    background-color: rgb(0, 119, 255);
+}
+.candle div:nth-child(2) {
+    width: 580px;
+    height: 40px;
+    background-color: rgb(14, 227, 242);
+}
+.candle div:nth-child(3) {
+    width: 450px;
+    height: 40px;
+    background-color: rgb(244, 119, 46);
+}
+.candle div:nth-child(4) {
+    width: 450px;
+    height: 40px;
+    background-color:rgb(101, 3, 182);
+}
+.candle div:nth-child(5) {
+    width: 170px;
+    height: 40px;
+    background-color: rgb(255, 183, 0);
+}
+.candle div:nth-child(6) {
+    width: 140px;
+    height: 40px;
+    background-color: rgb(10, 202, 148);
+}
+.candle div:nth-child(7) {
+    width: 110px;
+    height: 40px;
+    background-color: rgb(222, 25, 127);
+}
+.candle div:nth-child(8) {
+    width: 70px;
+    height: 40px;
+    background-color:rgb(1, 1, 40);
+    animation: float 2s ;
+    transform-origin:left;
+
+    
+}
+@keyframes float {
+    to {
+        transform: scalex(100%);
+        visibility: visible;
+    }
+    from {
+        transform: scaleX(0%);
+        visibility: hidden;
+    }
+}

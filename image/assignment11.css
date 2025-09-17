@@ -1,0 +1,77 @@
+nav {
+    width: auto;
+    height: 45px;
+    background-color: white;
+    justify-content: space-between;
+    padding: 20px;
+    display: flex;
+}
+.left-div {
+    display: flex;
+    gap: 25px;
+}
+.left-div div:nth-child(1) {
+    color: red;
+}
+.right-div {
+    display: flex;
+    gap: 20px;
+    color: blue;
+}
+.login {
+    width: 70px;
+    height: 25px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: -10px;
+}
+.signup {
+      width: 70px;
+    height: 25px;
+    background-color:rgb(225, 225, 225);
+    color:black;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: -10px;
+}
+.mother {
+    display: flex;
+
+}
+.pic {
+    width: 50%;
+    height: 550px;
+    background-color: aliceblue;
+    background-image: url(./pic.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.text {
+    width: 50%;
+    height: 550px;
+    background-color: antiquewhite;
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+}
+.write {
+    color: red;
+    font-style: unset;
+}
+span {
+    font-size: 50px;
+
+}
+.button {
+    width: 80px;
+    height: 40px;
+    background-color: red;
+    color: white;
+    align-content: center;
+    justify-content: center;
+    border-radius: 15px;
+}

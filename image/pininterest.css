@@ -1,0 +1,331 @@
+body {
+    max-width: 100%;
+    height: 200%;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: auto;
+    height: 50px;
+    padding: 20px 15px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 9999;
+}
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 15px;
+}
+.corner { 
+    width: 150px;
+    height: 30px;
+    border-radius: 25px;
+    border: 1px solid grey;
+    padding: 5px 8px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    cursor: pointer;
+
+}
+.circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: 649937;
+    text-align: center;
+    color: white;
+}
+.nav-right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.nav-left:hover {
+    background-color: #F8F7F2;
+    border-radius: 10px;
+}
+.corner:hover {
+   background-color: #F8F7F2;
+}
+.card {
+    width: 19%;
+    height: 120px;
+    border-radius: 20px;
+    display: flex;
+    padding: 0px 5px 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.card1 {
+    background-color: #D0D1CF;
+}
+.card2 {
+    background-color: #8B8884;
+
+}
+.card3 {
+    background-color: #B6ADAA;
+}
+.card4 {
+    background-color: #EDDDBB;
+}
+.card5 {
+    background-color: #BDBBB2;
+}
+.for-you {
+    display: flex;
+    justify-content: space-evenly;
+}
+.card-images {
+    display: flex;
+    position: relative;
+}
+.card-images div {
+    width: 70px;
+    height: 80px;
+    border-radius: 20px;
+    border: 2px solid white;
+    background-color: black;
+    position: absolute;
+    top: -40px;
+}
+.card-images div:nth-child(1) {
+    background-image: url(./1\(2\).jpg);
+    transform: rotate(-20deg);
+}
+.card-images div:nth-child(2) {
+    background-image: url(./img2.JPG);
+    left: 20px;
+    transform: rotate(-10deg);
+}
+.card-images div:nth-child(3) {
+    background-image: url(./1\(1\).jpg);
+    left: 40px;
+    transform: rotate(10deg);
+}
+.card-text span:first-child {
+    font-size:14px ;
+}
+.card-text span:last-child {
+    font-size: 20px;
+    font-weight: bold;
+}
+.fixed {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    position:fixed;
+    right: 20px;
+    bottom: 20px;
+
+}
+.fixedhover {
+background-color: black;
+color: white;
+padding: 5px 8px;
+text-align: center;
+border-radius: 15px;
+font-size: 10px;
+position: absolute;
+top: -10px;
+display: none;
+}
+.fixed:hover .fixedhover {
+display: block;
+ }
+ .fixed:hover {
+ background-color: #E7E6E3;
+}
+main {
+    margin: 20px 10px;
+
+}
+.col {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+/* .col-card {
+    width: 300px;
+    height: 400px;
+    background-color: green;
+    border-radius: 15px;
+    background-size: cover; */
+
+/* }
+.col div:nth-child(1) {
+    background-image: url(./1\(2\).jpg);
+}
+.col div:nth-child(2) {
+    background-image: url(./img1.JPG);
+}
+.col div:nth-child(3) {
+    background-image: url(./IMG_1119.JPG);
+}
+.col div:nth-child(4) {
+    background-image: url(./School-s-in-Session.webp);
+}
+.col div:nth-child(5) {
+    background-image: url(./Premium-Candid-Shots-Carousel-Card-1.webp);
+} */
+ .col-card-image {
+    width: 200px;
+    height: 300px;
+    border-radius: 15px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 6px;
+
+ }
+ .cci1 {
+    background-image: url(./240_F_1649703989_Zg8aGztR03aGNVd3O903lS8Ns7ttmZIo.jpg);
+ }
+ .cci2 {
+    background-image: url(./240_F_1655222998_X7HCexj4Ep1Z2Ygbu8laNEjVtHNW08BB.jpg);
+ }
+ .cci3 {
+    background-image: url(./1\(2\).jpg);
+ }
+  .cci4 {
+    background-image: url(./240_F_1657668114_uWXV6GEpGNBQDc7cm0t4GtYjFCea6Ray.jpg);
+ }
+  .cci5 {
+    background-image: url(./1\(1\).jpg);
+    
+ }
+ .col-card-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+ }
+ .more {
+    padding: 5px;
+ }
+ .more:hover {
+    background-color: #FAFAF9;
+    border-radius: 40%;
+    cursor: pointer;
+ }
+ .moreTools {
+    width: 250px;
+    font-size: 15px;
+    height: 180px;
+    background-color:white;
+    border-radius: 15px;
+    padding: 10px;
+    position: absolute;
+    left: 60px;
+    top: 390px;
+    border: 1px solid black;
+    display: none;
+ }
+ .moreTools span {
+    font-size: 12px;
+ }
+ .moreTools a {
+    color: black;
+    text-decoration: none;
+ }
+ .moreTools a:hover {
+    text-decoration: underline;
+ }
+ .tools {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0px;
+    border-radius: 10px;
+
+ }
+ .tools:hover {
+   background-color: #F6F6F3;
+ }
+ .tools-parent:hover .moreTools {
+    display: block;
+ }
+ .col-card-image:hover {
+    background-color: rgb(0, 0, 0,0.3);
+    background-blend-mode: overlay;
+ }
+ .card-top {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 3px;
+    display: none;
+ }
+.design {
+    color: white;
+    font-size: 16px;
+}
+.save {
+    background-color: red;
+    color: white;
+    border: 0px;
+    border-radius: 10px;
+    padding: 5px;
+
+}
+.design-btn {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 20px;
+
+}
+.design-btn:hover {
+    background-color: #26282B41;
+}
+.visit, .share {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    /* gap: 60px;
+    bottom:50px ;
+    position: absolute; */
+    display: none;
+}
+.col-card-image:hover .card-top {
+    display: flex;
+}
+.col-card-image:hover .card-bottom {
+    display: flex;
+}
+@media (max-width:960px) {
+    .nav-left, .nav-right {
+        display: none;
+    }
+    .logo, .menu-icon {
+        display: flex;
+        align-items: center;
+    }
+    .logo {
+        gap: 10px;
+
+    }
+    .logo b {
+        font-size: 30px;
+    }
+}
+.logo {
+    display: none;
+}

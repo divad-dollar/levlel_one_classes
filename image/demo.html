@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Positioning Illustrated Guide</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f9f9f9;
+    }
+
+    section {
+      height: 400px;
+      padding: 20px;
+      border-bottom: 2px solid #ccc;
+      position: relative;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    .box {
+      width: 160px;
+      height: 120px;
+      color: white;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      background-size: 60px;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    /* Relative */
+    .relative {
+      background-color: teal;
+      background-image: url('https://img.icons8.com/ios-filled/100/ffffff/arrow-down-right.png');
+      position: relative;
+      top: 20px;   /* moves down */
+      left: 30px;  /* moves right */
+    }
+
+    /* Absolute */
+    .absolute-parent {
+      position: relative; /* reference for absolute child */
+      height: 250px;
+      background: #cfe8ff;
+      border-radius: 10px;
+    }
+    .absolute {
+      background-color: crimson;
+      background-image: url('https://img.icons8.com/ios-filled/100/ffffff/target.png');
+      position: absolute;
+      top: 60px;
+      left: 60px;
+    }
+
+    /* Sticky */
+    .sticky {
+      background-color: orange;
+      background-image: url('https://img.icons8.com/ios-filled/100/ffffff/pin.png');
+      position: sticky;
+      top: 0; /* sticks to top of viewport while scrolling */
+    }
+
+    /* Fixed */
+    .fixed {
+      background-color: purple;
+      background-image: url('https://img.icons8.com/ios-filled/100/ffffff/lock.png');
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <section>
+    <h2>Relative</h2>
+    <p>This teal box is <strong>relative</strong> to its normal spot. The arrow shows it’s shifted down-right, but the original space remains reserved.</p>
+    <div class="box relative">Relative</div>
+  </section>
+
+  <section class="absolute-parent">
+    <h2>Absolute</h2>
+    <p>The red box is <strong>absolute</strong>. The “target” icon shows it’s locked to this blue parent’s coordinate system.</p>
+    <div class="box absolute">Absolute</div>
+  </section>
+
+  <section>
+    <h2>Sticky</h2>
+    <p>The orange box is <strong>sticky</strong>. The pin icon shows it will stick to the top of the screen while scrolling inside this section.</p>
+    <div class="box sticky">Sticky</div>
+    <p style="margin-top:300px;">⬇️ Keep scrolling to see the sticky effect...</p>
+  </section>
+
+  <section>
+    <h2>Fixed</h2>
+    <p>The purple box is <strong>fixed</strong>. The lock icon shows it stays in the bottom-right corner no matter how much you scroll.</p>
+  </section>
+
+  <div class="box fixed">Fixed</div>
+
+</body>
+</html>

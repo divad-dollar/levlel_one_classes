@@ -1,0 +1,254 @@
+nav {
+    width: auto;
+    height: 45px;
+    background-color: white;
+    justify-content: space-between;
+    padding: 20px;
+    display: flex;
+    position: sticky; 
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 2px rgba(0, 0, 0, 1);
+}
+.left-div {
+    display: flex;
+    gap: 25px;
+}
+.left-div div:nth-child(1) {
+    color: red;
+}
+.right-div {
+    display: flex;
+    gap: 20px;
+    color: blue;
+}
+.login {
+    width: 70px;
+    height: 25px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: -10px;
+}
+.signup {
+      width: 70px;
+    height: 25px;
+    background-color:rgb(225, 225, 225);
+    color:black;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: -10px;
+}
+.mother {
+    display: flex;
+    height: 700px;
+
+}
+.pic {
+    width: 50%;
+    height: 650px;
+    background-color: aliceblue;
+    background-image: url(./240_F_1663412536_hUV7zxJH5Oo2k8tjiPRDdWh6vtUSNpyS.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    align-content: center;
+    justify-content: center;
+}
+.text {
+    width: 50%;
+    height: 650px;
+    background-color: antiquewhite;
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+}
+.write {
+    color: red;
+    font-style: unset;
+}
+span {
+    font-size: 50px;
+
+}
+.button {
+    width: 80px;
+    height: 40px;
+    background-color: red;
+    color: white;
+    align-content: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+.imgbox {
+    width: 200px;
+    height: 400px;
+    border-radius: 20px;
+    background-image: url(./240_F_1666012945_JhNVK8g0IUgWj2lXpRMEC44OD2VptNAd.jpg);
+    background-size: cover;
+    margin: 40px;
+    align-content: center;
+    justify-content: center;
+    position: relative;
+
+}
+.imgbox div {
+    width: 70px;
+    height: 70px;
+    background-image: url(./240_F_1657673481_VCLOx5SdNJqPAdIQBZqQipKPvifheEve.jpg);
+    background-position: center;
+    border-radius: 70px;
+    border: 2px solid white;
+    top: 340px;
+    position: absolute;
+    left: -30px;
+}
+.mother2 {
+    display: flex;
+    background-color: rgb(203, 249, 255);
+    height: 1000px;
+    
+}
+.pic2 {
+    width: 50%;
+    height: 650px;
+    display: flex;
+    gap: 1px;
+}
+.text2 {
+    width: 50%;
+    height: 650px;
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(42, 168, 247);
+}
+.save {
+    color: rgba(3, 78, 109, 0.705);
+}
+.container1 {
+    height: 650px;
+    width: 50%;
+}
+.container1 div{
+   border-radius: 50px;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+
+}
+.furniture {
+    background-image: url(./future-home-vibes-adb19e98.png);
+    width: 250px;
+    height: 250px;
+    align-content: center;
+    text-align: center;
+}
+.ferm {
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+    line-height: 1;
+
+}
+
+.cards {
+    display: flex;
+    gap: 5px;
+}
+.cards div {
+     height: 80px;
+    width: 60px;
+    border-radius: 20px;
+    background-color: white;
+    top: -90px;
+    left: 34px;
+    position: relative; 
+    background-position: center;
+    background-size: cover;
+}
+.cards :nth-child(1) {
+    background-image: url(./future-home1-b8bc36e8.png);
+}
+.cards :nth-child(2) {
+    background-image: url(./future-home2-31c812cc.png);
+}
+.cards :nth-child(3) {
+    background-image: url(./future-home3-037e8d49\ \(1\).png);
+}
+.serve {
+    height: 70px;
+    width: 140px;
+    margin-top: -50px;
+    margin-left: 65px;
+    border-radius: 10px;
+    background-image: url(./serve-my-drinks-4de83489.png);
+    color: white;
+    font-size: 20px;
+    align-items: center;
+    padding: 20px;
+    font-weight: bold;
+    padding-top: 100px;
+}
+.container2 div{
+   /* border-radius: 50px; */
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.bedroom {
+    border-radius: 35px;
+    width: 130px;
+    height: 65px;
+    align-content: center;
+    background-image: url(./scandinavian-bedroom-696dfba5.png);
+    background-position: center;
+    background-size: cover;
+     color: white;
+    font-size: 20px;
+    align-items: center;
+    padding: 20px;
+    padding-top: 80px;
+    margin-left: -20px;
+    font-weight: bold;
+}
+.dreams {
+      width: 90px;
+    height: 30px;
+    align-content: center;
+    background-image: url(./deck-of-dreams-205a139e.png);
+    background-position: center;
+    background-size: cover;
+     color: white;
+    font-size: 18px;
+    padding: 20px;
+    padding-top: 80px;
+    left: -20px;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-left: -40px;
+    font-weight: bold;
+}
+.bathroom {
+     width: 110px;
+    height: 60px;
+    align-content: center;
+    background-image: url(./bathroom-upgrade-02599fd4.png);
+    background-position: center;
+    background-size: cover;
+     color: white;
+    font-size: 18px;
+    align-items: center;
+    padding: 20px;
+    padding-top: 80px;
+    left: -20px;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-left: -40px;
+    font-weight: bold;
+}
+

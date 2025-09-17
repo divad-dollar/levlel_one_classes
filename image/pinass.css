@@ -1,0 +1,49 @@
+body {
+    background-color: black;
+    background-image: url(./School-s-in-Session.webp);
+    background-position: center;
+    background-repeat: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: auto;
+    height: 100px;
+    background-color: white;
+    padding: 20px;
+    align-items: center;
+    color: black;
+    gap: 10px;
+    
+}
+.pinterest {
+    color: red;
+    font-size: 30px;
+}
+.left {
+    /* display: flex; */
+    gap: 10px;
+}
+.right {
+    display: flex;
+    gap: 10px;
+}
+.login {
+    width: 70px;
+    height: 30px;
+    background-color: red;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+}
+.signup {
+      width: 70px;
+    height: 30px;
+    background-color:rgb(194, 188, 188);
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+}

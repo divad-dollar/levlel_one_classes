@@ -1,0 +1,43 @@
+.square {
+    background-image: url(./240_F_1657668114_uWXV6GEpGNBQDc7cm0t4GtYjFCea6Ray.jpg);
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    /* transform: translate(30px, 50px); */
+    /* transform: translateX(30px); */
+    transform: rotateX(120deg);
+}
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 100px;
+    transform: scale(0.5);
+    animation: zoom 10s infinite ease-in-out;
+}
+.rectangle {
+    background-color: green;
+    width: 200px;
+    height: 100px;
+    margin-top: 50px;
+    transform: translateX(30px);
+    transform: translateY(30px);
+    animation: run 5s infinite ease-in-out;
+}
+@keyframes zoom {
+    to {
+        transform: scale(1.5);
+        background-color: indigo;
+
+    }
+}
+@keyframes run { 
+    to {
+        transform: translateX(90vw) translateY(-250px);
+        background-color: indigo;
+        height: 200px;
+        width: 200px;
+        border-radius: 50%;
+    }
+    
+}

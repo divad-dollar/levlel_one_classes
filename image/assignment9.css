@@ -1,0 +1,57 @@
+body {
+    overflow: hidden;
+    max-width: 100%;
+    background-color: black;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    width: auto;
+    padding: 15px 30px;
+    font-size: 20px;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    background-color: white;
+
+
+}
+.nav-left {
+    color:#546473;
+    gap: 30px;
+    display: flex; 
+}
+.nav-right {
+    display: flex;
+    gap: 5px;
+
+}
+.box1 {
+    width: 90px;
+    height: 30px;
+    color: black;
+    border-radius: 10px;
+    border: 1px solid black;
+    text-align: center;
+    justify-items: center;
+    padding: 10px 15px;
+}
+.box2 {
+    width: 170px;
+    height: 30px;
+    background-color: black;
+    border-radius: 10px;
+    text-align: center;
+    justify-items: center;
+    padding: 10px 15px;
+    color: white;
+}
+.piggy {
+    margin: -10px -15px;
+    cursor: pointer;
+}
+/* .piggy:hover {
+    width: 190px;
+    background-color: rgb(13, 14, 14);
+} */

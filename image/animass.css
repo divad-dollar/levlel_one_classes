@@ -1,0 +1,89 @@
+body {
+    background-color:black;
+    align-content: center;
+    justify-items: center;
+}
+.circle {
+    background-color: rgb(35, 35, 35);
+    width:30px ;
+    height: 30px;
+    border-radius: 30px;
+    border: 2px red solid;
+    transform: translateY(-200px);
+    transform: scale();
+    animation: circle infinite 5s ease-in-out
+}
+@keyframes circle {
+    to {
+        width: 200px;
+        height: 200px;
+        border: 2px blue solid;
+        border-radius: 200px;
+    }
+    
+}
+.first {
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+}
+.first div {
+   width: 150px;
+   height: 150px;
+   border: 2px red solid ;
+   border-radius: 10px;
+   background-color: rgb(32, 32, 32);
+}
+.box1 {
+    animation:run 5s infinite ease-in-out ;
+}
+@keyframes run {
+    to {
+        transform: translateX(-30vw) translateY(-50px)rotate(90deg);
+        border: blue solid 2px;
+    }
+    
+}
+.box2 {
+    animation:work 5s infinite ease-in-out ;
+}
+.box3 {
+    animation:zoom 5s infinite ease-in-out ;
+}
+.box4 {
+    animation:flash 5s infinite ease-in-out ;
+}
+@keyframes work {
+    to {
+        transform: translateX(30vw) translateY(-50px)rotate(-90deg);
+         border: blue solid 2px;
+    }
+    
+}
+@keyframes zoom {
+    to {
+        transform: translateX(-30vw) translateY(50px)rotate(90deg);
+         border: blue solid 2px;
+    }
+    
+}
+@keyframes flash {
+    to {
+        transform: translateX(30vw) translateY(50px)rotate(-90deg);
+         border: blue solid 2px;
+    }
+    
+}
+p {
+    color: red;
+    font-style: 'inter';
+    font-size: 30px;
+    animation: text infinite ease-in-out 2s;
+}
+@keyframes text {
+   to {
+    color:blue;
+    font-size: 60px;
+
+   }    
+}

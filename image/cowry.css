@@ -1,0 +1,318 @@
+body {
+    /* width: 100%; */
+    /* height: 100%; */
+    overflow-x: hidden;
+}
+nav {
+    position:sticky;
+    z-index: 9999;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    width: 98%;
+    height: 50px
+}
+.logo {
+    visibility: hidden;
+    background-color: white;
+}
+.menu {
+    display: none;
+}
+.left {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-left: -500px;
+}
+.text {
+    gap: 30px;
+    display: flex;
+    color:#6e83a3 ;
+}
+.right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    top: -30px;
+
+}
+.right :nth-child(1) {
+    color:#1e78f6;
+    font-weight: bold;
+    font-family:Rency, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif ;
+    font-size: 15px;
+    line-height: 45px;
+}
+.right :nth-child(2) {
+    color:white;
+    font-weight: bold;
+    font-family:Rency, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif ;
+    font-size: 15px;
+    line-height: 45px;
+    width: 150px;
+    padding: 5px;
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-color:#1e78f6 ;
+    position: sticky;
+    z-index: 9999;
+}
+.video-container video {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    /* left: 0; */
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+.video-container {
+    width: 130%;
+    position: relative;
+    height: 700px;
+    overflow: hidden;
+}
+.write {
+    color:#082552 ;
+    font-family: Rency, sans-serif;
+font-size: 80px;
+font-weight: 600;
+line-height: 88px;
+margin-top: 100px;
+margin-left: 20px;
+}
+.names {
+    margin: 20px;
+    font-family: Rency, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 37.5px;
+    color: rgb(8, 37, 82);
+    display: flex;
+    gap: 10px;
+}
+.name-change {
+    /* background-color:rgb(227, 221, 221) ; */
+    font-family: Rency;
+font-size: 30px;
+font-weight: 500;
+line-height: 37.5px;
+color: rgb(114, 114, 114);
+}
+.name-change div {
+    position: absolute; 
+    background-color:transparent;
+}
+.name-change :nth-child(1) {
+   animation: dissapear 1s forwards ease-out;
+   visibility: hidden;
+}
+.name-change :nth-child(2) {
+   animation: dissapear 1s forwards ease-out 1s;
+   visibility: hidden;
+}
+.name-change :nth-child(3) {
+   animation: dissapear 1s forwards ease-out 2s;
+   visibility: hidden;
+}
+.name-change :nth-child(4) {
+   animation: dissapear 1s forwards ease-out 3s;
+   visibility: hidden;
+}
+@keyframes dissapear {
+    to {
+        transform: translateY(0px);
+        visibility: hidden;
+    }
+    from {
+        transform: translateY(20px);
+        visibility: visible;
+    }
+}
+
+.form {
+    display: flex;
+    margin: 20px;
+    gap: 10px;
+}
+.email {
+    width: 250px;
+    height: 50px;
+    border-radius: 5px;
+    border: 0;
+    padding: 20px;
+}
+.invest {
+    width: 200px;
+    height: 50px;
+    background-color: #1e78f6;
+    border-radius: 5px;
+    border: 0;
+    text-align: center;
+    align-content: center;
+    font-family: Rency, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 45px;
+    color: rgb(255, 255, 255);
+    
+}
+.customers {
+    font-family: Rency;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16.1px;
+    color: rgb(108, 108, 108);
+    margin: 20px;
+    align-items: center;
+    display: flex;
+}
+.second-container {
+    width: 130%;
+    position: relative;
+    height: 700px;
+    overflow: hidden;
+    display: flex;
+}
+.left-div {
+    color:#082552 ;
+    font-family: Rency, sans-serif;
+    font-size: 80px;
+    font-weight: 600;
+    line-height: 88px;
+    margin-top: 100px;
+    margin-left: 20px;
+}
+.little {
+    font-style: unset;
+    font-family: Rency;
+    font-size: 80px;
+    font-weight: 200;
+    line-height: 80px;
+    color: rgb(8, 37, 82);
+}
+.second-text {
+    margin-top: 20px;
+    font-family: Rency, sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 35px;
+    color: rgb(8, 37, 82);
+}
+.wealth {
+    width: 200px;
+    height: 40px;
+    background-color: #1e78f6;
+    text-align: center;
+    border-radius: 7px;
+    margin-top: 30px;
+    font-family: Rency, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 45px;
+    color: rgb(255, 255, 255);
+}
+.chart {
+    position:absolute;
+    z-index: -1;
+    animation: flow .7s forwards ;
+    transform-origin: bottom;
+}
+@keyframes flow {
+    to {
+        transform: scaleY(100%);
+    }
+      from {
+        transform: scaleY(0%);
+    }
+}
+.box {
+    width: 300px;
+    height: 130px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+    position: relative;
+    background-color:white;
+    right: -300px;
+    top: 40px;
+    margin-top: 20px;
+    gap: 5px;
+    text-align: left;
+    padding: 10px;
+    font-family: Rency;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19.6px;
+    color: rgb(108, 130, 163);
+}
+.box1 {
+    animation: drop .2s forwards ease 1s;
+    visibility: hidden;
+}
+.box2 {
+    left: 0px;
+    animation: drop .2s forwards ease 1.5s;
+    visibility: hidden;
+}
+.box3 {
+    left: -200px;
+    animation: drop .2s forwards ease 2s;
+    visibility: hidden;
+}
+p {
+    font-family: Rency, sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 23.75px;
+    color: rgb(8, 37, 82);
+}
+@keyframes drop {
+    to {
+        transform: translateY(0px);
+        visibility: visible;
+    }
+     from {
+        transform: translateY(-200px);
+        visibility: hidden;
+    }
+}
+.circle {
+    font-family: Rency;
+    font-size: 15px;
+    font-weight:bolder;
+    line-height: 11.5px;
+    color: rgb(0, 0, 0);
+    width: 10px;
+    height: 10px;
+    border-radius: 40px;
+    background-color: white;
+    border: 1px black;
+    text-align: center;
+    justify-items: center;
+    padding: 20px;
+    transform: translateY(-115px) translateX(315px);
+}
+@media (max-width: 1007px) {
+    nav {
+        background-color: blue;
+        height: 70px;
+    }
+    .left {
+        display: none;
+    }
+    .logo {
+        visibility: visible;
+    }
+    .menu {
+        display: block;
+    }
+    .right {
+        display: none;
+    }
+}

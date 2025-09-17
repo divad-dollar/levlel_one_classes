@@ -1,0 +1,37 @@
+body {
+    background-color: black;
+    color: white;
+}
+form {
+    margin: 20px 0px 0px 0px;
+}
+input {
+    width: 410px;
+    height: 30px;
+    background-color: rgb(87, 84, 84);
+    color: white;
+    border-radius: 5px;
+    border: 0PX black;
+}
+.signup {
+    width: 400px;
+    height: 30px;
+    background-color: rgb(249, 0, 83);
+    text-align: center;
+    padding: 5px ;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+a {
+    color: red;
+}
+::placeholder {
+    color: white;
+    font-size: 10px;
+}
+.signup:hover {
+    background-color: rgb(176, 216, 47);
+    width: 400px;
+    height: 30px;
+}

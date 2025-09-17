@@ -1,0 +1,99 @@
+/* .content {
+    width: 300px;
+    height: 600px;
+    background-color: black;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    
+} */
+/* .mother-container {
+    display: flex;
+    gap: 20px;
+} */
+ body {
+    background-color: black;
+ }
+ .container {
+    display:flex;
+ }
+ .first-box {
+   background-color: #141414;
+   width: 500px;
+   height: 50px;
+   border-radius: 30px;
+   border: 1px solid gray;
+   color: white;
+   padding: 10px 8px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+ }
+ #first-icon {
+    width:30px ;
+    height: 30px;
+    background-color: gold;
+    border-radius: 50%;
+    
+ }
+ #second-icon {
+    width:30px ;
+    height: 30px;
+    background-color: gray;
+    border-radius: 50%;
+    
+ }
+ .circles {
+    display: flex;
+    gap: 5px;
+    
+ }
+ .second-box {
+   background-color:  #141414;
+    width: 500px;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px solid gray;margin: 10px 0px 0px 0px;
+
+ }
+ .third-box {
+   background-color: #141414;
+   width: 480px;
+   height: 200px;
+   border-radius: 10px;
+   border: 1px solid grey;
+   padding: 5px 10px;
+   margin: 10px 0px 0px 0px;
+ }
+  textarea {
+   background-color: #141414;
+   width: 480px;
+   height: 200px;
+   border: 0px black;
+   margin-left: 10px;
+ } 
+ .seed {
+   color: white;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background-color: rgb(59, 58, 58);
+   border-radius: 10px;
+   padding: 5px 8px;
+   
+   
+ }
+ .under-seed {
+   color: grey;
+   font-size: 12px;
+ }
+ .flexed {
+    width: 200px;
+    height: 50px;
+    background-color:rgb(59, 58, 58);
+    border-radius: 10px;
+    padding: 5px 5px;
+ }
+ .the-flexed {
+   display: flex;
+   gap: 5px;
+ }
